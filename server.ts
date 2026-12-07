@@ -8,7 +8,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const app = express();
-const PORT = Number(process.env.PORT || 3001);
+const PORT = Number(process.env.PORT || 3000);
 const DEFAULT_ROBOFLOW_MODEL_ID = "dieu-hoang-2updi/gannhan-u30hc-11-yolo26s-seg-t1";
 const DEFAULT_ROBOFLOW_CONFIDENCE = 30;
 
