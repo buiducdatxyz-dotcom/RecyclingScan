@@ -1,0 +1,959 @@
+{
+  "project": "dieu-hoang-2updi/gannhan-u30hc",
+  "model": "dieu-hoang-2updi/gannhan-u30hc-8-yolo26s-seg-t1",
+  "split": "test",
+  "source": "Roboflow live project Dataset split and current saved project annotations. Version 8 reports 46 test images; its exact export and cross-split deduplication are not verified.",
+  "images": [
+    {
+      "id": "D2Th2eSkuJ4SwiJGCrmY",
+      "file": "images/test-001.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 010052.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/D2Th2eSkuJ4SwiJGCrmY/original.jpg",
+      "width": 665,
+      "height": 656,
+      "annotationRevision": 16,
+      "boxes": [
+        {
+          "label": "23 - CTA",
+          "x": 233,
+          "y": 303.95,
+          "width": 131,
+          "height": 117.39
+        },
+        {
+          "label": "07-Other",
+          "x": 400.1,
+          "y": 329.48,
+          "width": 127.58,
+          "height": 118.69
+        }
+      ],
+      "sha256": "3188297fafb7eb9bd1ce92cb3d4b4d6835fc9c5accd979631d21d6b6dc581956"
+    },
+    {
+      "id": "Cx03KhXIxwlARwuqxTmb",
+      "file": "images/test-002.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 013317.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/Cx03KhXIxwlARwuqxTmb/original.jpg",
+      "width": 570,
+      "height": 563,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "90 - C-LDPE",
+          "x": 243.74,
+          "y": 286.18,
+          "width": 94.94,
+          "height": 106.65
+        },
+        {
+          "label": "02 - HDPE",
+          "x": 352.59,
+          "y": 283.24,
+          "width": 90.14,
+          "height": 103.26
+        }
+      ],
+      "sha256": "84a42db869df244b1cb6bd5cf2bf14d399b7f813d497f90023a93d1e0320dbae"
+    },
+    {
+      "id": "DgDjEasT1BBdOInViSlX",
+      "file": "images/test-003.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 013352.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/DgDjEasT1BBdOInViSlX/original.jpg",
+      "width": 762,
+      "height": 756,
+      "annotationRevision": 7,
+      "boxes": [
+        {
+          "label": "05 - PP",
+          "x": 379.2,
+          "y": 360.26,
+          "width": 51.47,
+          "height": 59.01
+        },
+        {
+          "label": "02 - HDPE",
+          "x": 474.44,
+          "y": 366.45,
+          "width": 52.63,
+          "height": 61.57
+        },
+        {
+          "label": "84-CPAP",
+          "x": 571.91,
+          "y": 373.7,
+          "width": 52.64,
+          "height": 60.35
+        }
+      ],
+      "sha256": "6f702b9c67823ee6d4a61c45436dc6270a48030ff1172e18b2e517eebc238b73"
+    },
+    {
+      "id": "Ep8CLb1bJYkKmIoMtBRB",
+      "file": "images/test-004.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 015253.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/Ep8CLb1bJYkKmIoMtBRB/original.jpg",
+      "width": 687,
+      "height": 631,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "21 - PAP",
+          "x": 372.15,
+          "y": 265.25,
+          "width": 71.44,
+          "height": 87.71
+        },
+        {
+          "label": "01 - PET",
+          "x": 379.6,
+          "y": 373.75,
+          "width": 71.07,
+          "height": 87.94
+        }
+      ],
+      "sha256": "247bbf5dfd1369bf0a9610f41ab16d77c47d052375ec3d82ed7714ecd5ec7057"
+    },
+    {
+      "id": "Itcht9xf6SHAnTMKpsXq",
+      "file": "images/test-005.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 020426.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/Itcht9xf6SHAnTMKpsXq/original.jpg",
+      "width": 551,
+      "height": 527,
+      "annotationRevision": 5,
+      "boxes": [
+        {
+          "label": "05 - PP",
+          "x": 257.4,
+          "y": 127.66,
+          "width": 132.8,
+          "height": 152.92
+        },
+        {
+          "label": "21 - PAP",
+          "x": 249.17,
+          "y": 369.29,
+          "width": 129.57,
+          "height": 152.55
+        }
+      ],
+      "sha256": "f2892ad2cef3154fa8fd55e642b0e856044d1ea140574b29eef959f5320872a7"
+    },
+    {
+      "id": "I9Z5LeC5APg1OBGRs0oy",
+      "file": "images/test-006.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 022551.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/I9Z5LeC5APg1OBGRs0oy/original.jpg",
+      "width": 621,
+      "height": 601,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "01 - PET",
+          "x": 362.27,
+          "y": 245,
+          "width": 46.36,
+          "height": 64.55
+        }
+      ],
+      "sha256": "d0cd457718d00d0d042c023db1b005eebade47d6f109adb7ea0dcbab1c507ce0"
+    },
+    {
+      "id": "HO0QIk5Gbchhf2ozovZp",
+      "file": "images/test-007.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 022609.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/HO0QIk5Gbchhf2ozovZp/original.jpg",
+      "width": 552,
+      "height": 538,
+      "annotationRevision": 1,
+      "boxes": [
+        {
+          "label": "01 - PET",
+          "x": 280.49,
+          "y": 211.99,
+          "width": 46.68,
+          "height": 65.82
+        }
+      ],
+      "sha256": "45faf6c4224c37d4ed34108b773115beb6d05906d6d8a885ed2620e1a539a827"
+    },
+    {
+      "id": "G1abhfPf5ggFZ0jFDsnJ",
+      "file": "images/test-008.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 023145.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/G1abhfPf5ggFZ0jFDsnJ/original.jpg",
+      "width": 632,
+      "height": 583,
+      "annotationRevision": 2,
+      "boxes": [
+        {
+          "label": "02 - HDPE",
+          "x": 326.8,
+          "y": 286.15,
+          "width": 69.45,
+          "height": 82.93
+        }
+      ],
+      "sha256": "2ca5ede90f4b9463e4fe03a83cd7f399af1d09aa7e8b1e8152402e225805d607"
+    },
+    {
+      "id": "GNbrEO9ug2tyoFYVhmnH",
+      "file": "images/test-009.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 023213.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/GNbrEO9ug2tyoFYVhmnH/original.jpg",
+      "width": 552,
+      "height": 537,
+      "annotationRevision": 2,
+      "boxes": [
+        {
+          "label": "04 - LDPE",
+          "x": 270.83,
+          "y": 226.67,
+          "width": 71.67,
+          "height": 96.67
+        }
+      ],
+      "sha256": "dfd93c31ce40aef5fdc0fac88112374da245f0d9d6df27dfbc432521983c7179"
+    },
+    {
+      "id": "F6zzboD1QansK6Y2cuTM",
+      "file": "images/test-010.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 025141.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/F6zzboD1QansK6Y2cuTM/original.jpg",
+      "width": 530,
+      "height": 516,
+      "annotationRevision": 2,
+      "boxes": [
+        {
+          "label": "84-CPAP",
+          "x": 235.38,
+          "y": 235,
+          "width": 76.92,
+          "height": 99.23
+        }
+      ],
+      "sha256": "558415a0ee915cbe223165466bc205c37142e8589b4a4d4e18543887c485e98c"
+    },
+    {
+      "id": "FJxbKqfmAvIh5ZzgUYpE",
+      "file": "images/test-011.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 025651.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/FJxbKqfmAvIh5ZzgUYpE/original.jpg",
+      "width": 725,
+      "height": 707,
+      "annotationRevision": 2,
+      "boxes": [
+        {
+          "label": "05 - PP",
+          "x": 405.56,
+          "y": 317.22,
+          "width": 164.44,
+          "height": 212.22
+        }
+      ],
+      "sha256": "9583729c0a7e76893d4c6aff3b1595f6aac98f5ebe3481e5306a65e0ec6704e8"
+    },
+    {
+      "id": "Ek0jiVKKGUxuKR7MJOGB",
+      "file": "images/test-012.png",
+      "originalName": "Ảnh chụp màn hình 2026-09-16 030517.png",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/Ek0jiVKKGUxuKR7MJOGB/original.jpg",
+      "width": 636,
+      "height": 617,
+      "annotationRevision": 2,
+      "boxes": [
+        {
+          "label": "02 - HDPE",
+          "x": 351.4,
+          "y": 222.54,
+          "width": 94.8,
+          "height": 92.58
+        }
+      ],
+      "sha256": "a3a32964005fa6ff47984b1c930135942d4c082ec4f5b18c053e6281d6d74c58"
+    },
+    {
+      "id": "DcfH0KiDH0WR2yWoktnW",
+      "file": "images/test-013.jpg",
+      "originalName": "18.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/DcfH0KiDH0WR2yWoktnW/original.jpg",
+      "width": 524,
+      "height": 516,
+      "annotationRevision": 7,
+      "boxes": [
+        {
+          "label": "41 - ALU",
+          "x": 215.47,
+          "y": 291.79,
+          "width": 108.41,
+          "height": 105.37
+        },
+        {
+          "label": "05 - PP",
+          "x": 325.81,
+          "y": 293.02,
+          "width": 106.1,
+          "height": 110.33
+        }
+      ],
+      "sha256": "5cb38199e0584f40fcc5f87cbbf6612e767a19cec31aec1ee69084c2c2c259f4"
+    },
+    {
+      "id": "J6nIyCDBIoDqymskvlNY",
+      "file": "images/test-014.jpg",
+      "originalName": "20.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/J6nIyCDBIoDqymskvlNY/original.jpg",
+      "width": 511,
+      "height": 490,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "90 - C-LDPE",
+          "x": 258.57,
+          "y": 260.96,
+          "width": 125.15,
+          "height": 150.18
+        }
+      ],
+      "sha256": "17b183c9cc5dcc40b7b2de3ce08d462ac9b82d533bb512a8ae7a3c68fb523c00"
+    },
+    {
+      "id": "D4vbeaKaVAsfr4GHR0lu",
+      "file": "images/test-015.jpg",
+      "originalName": "26.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/D4vbeaKaVAsfr4GHR0lu/original.jpg",
+      "width": 550,
+      "height": 563,
+      "annotationRevision": 12,
+      "boxes": [
+        {
+          "label": "71-GL",
+          "x": 225.22,
+          "y": 302.35,
+          "width": 87.91,
+          "height": 119.28
+        },
+        {
+          "label": "41 - ALU",
+          "x": 316.04,
+          "y": 299.69,
+          "width": 84.92,
+          "height": 119.38
+        }
+      ],
+      "sha256": "027aa709f7325147e3192c89e6dff6f62317ec44b456f611dcc3bd31f7f22cfe"
+    },
+    {
+      "id": "EHpNsKFqdOTC0HV3yQvp",
+      "file": "images/test-016.jpg",
+      "originalName": "28.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/EHpNsKFqdOTC0HV3yQvp/original.jpg",
+      "width": 580,
+      "height": 561,
+      "annotationRevision": 5,
+      "boxes": [
+        {
+          "label": "90 - C-LDPE",
+          "x": 247.95,
+          "y": 112.22,
+          "width": 170.86,
+          "height": 207.68
+        }
+      ],
+      "sha256": "f062671c433f2b019b2453f86e9bd06d7191898c907cf4e0b501beb8fce34461"
+    },
+    {
+      "id": "GkjFcqSpDCHhq05rtTRM",
+      "file": "images/test-017.jpg",
+      "originalName": "1788964829259_7241345558842557154_g3068667276763390986_2da0613fa39d4aa43a905058e206e266.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/GkjFcqSpDCHhq05rtTRM/original.jpg",
+      "width": 530,
+      "height": 649,
+      "annotationRevision": 9,
+      "boxes": [
+        {
+          "label": "21 - PAP",
+          "x": 269.67,
+          "y": 539.74,
+          "width": 47.86,
+          "height": 61.54
+        },
+        {
+          "label": "07-Other",
+          "x": 325.08,
+          "y": 541.14,
+          "width": 48.9,
+          "height": 62.83
+        }
+      ],
+      "sha256": "016f2b74b94e7dc165f6562908a62924420ca057f84460c866de7d6e5009eab2"
+    },
+    {
+      "id": "CE19NWBMDdfrxekSOT26",
+      "file": "images/test-018.jpg",
+      "originalName": "1788965679419_7241345558842557154_g3068667276763390986_b0dae66c1a176fd12d920f51c08d9f85.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/CE19NWBMDdfrxekSOT26/original.jpg",
+      "width": 643,
+      "height": 630,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "02 - HDPE",
+          "x": 312.53,
+          "y": 299.74,
+          "width": 148.37,
+          "height": 221.53
+        }
+      ],
+      "sha256": "9fa115033cbf84638516c52d740bd247c017f243567bf7b38382203069513880"
+    },
+    {
+      "id": "CmIPKDt9Rx4KLXh6gkx5",
+      "file": "images/test-019.jpg",
+      "originalName": "1788965563259_7241345558842557154_g3068667276763390986_dd876734d23138e1757dcba1680c26cb.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/CmIPKDt9Rx4KLXh6gkx5/original.jpg",
+      "width": 578,
+      "height": 590,
+      "annotationRevision": 7,
+      "boxes": [
+        {
+          "label": "84-CPAP",
+          "x": 286.35,
+          "y": 305.23,
+          "width": 123.33,
+          "height": 156.43
+        }
+      ],
+      "sha256": "daedd8e92174ebd3127d1499684ae9592bae66f8bdc391d9826f7c91cadeccfe"
+    },
+    {
+      "id": "JAaMmrG5PRDoLOXl7I7A",
+      "file": "images/test-020.jpg",
+      "originalName": "1788965757724_7241345558842557154_g3068667276763390986_cfb82d9c3b16b3a707fe1656bd7badb0.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/JAaMmrG5PRDoLOXl7I7A/original.jpg",
+      "width": 508,
+      "height": 507,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "21 - PAP",
+          "x": 198.27,
+          "y": 275.32,
+          "width": 98.72,
+          "height": 118.89
+        },
+        {
+          "label": "02 - HDPE",
+          "x": 318.23,
+          "y": 268.28,
+          "width": 87.53,
+          "height": 118.15
+        }
+      ],
+      "sha256": "6c1ea6fd9c929214ce3c09ef24ef5b63f70ffc902927d66d964dca10efba41ed"
+    },
+    {
+      "id": "EX2WU53xE3gSU5RYRJj6",
+      "file": "images/test-021.jpg",
+      "originalName": "1788696304004_109285385796200230_g5723010459300725198_d3925ae7dfb61dcc516db3ccec1a4d32.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/EX2WU53xE3gSU5RYRJj6/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "21 - PAP",
+          "x": 956.87,
+          "y": 1462.65,
+          "width": 434.78,
+          "height": 518.58
+        }
+      ],
+      "sha256": "459078877fcff26135d517b7ae0564c191106b42ebb44158cfcc3f4f3b88f71e"
+    },
+    {
+      "id": "E4lvxCnspxdJufLjpetw",
+      "file": "images/test-022.jpg",
+      "originalName": "1788696381247_109285385796200230_g5723010459300725198_11bd71bb29122dd5ac69cfe056ba7984.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/E4lvxCnspxdJufLjpetw/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "21 - PAP",
+          "x": 704.64,
+          "y": 1297.27,
+          "width": 217.28,
+          "height": 309.21
+        }
+      ],
+      "sha256": "6bd87f78ecd5c44697a430084f093f0f7a52d8263dde6bdcf7b8a275ad6472c6"
+    },
+    {
+      "id": "HTJ1e7wifNkuFNuAhZSZ",
+      "file": "images/test-023.jpg",
+      "originalName": "1788696381424_109285385796200230_g5723010459300725198_8212468ee1f4a2dcedc979b474ffa9fe.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/HTJ1e7wifNkuFNuAhZSZ/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 5,
+      "boxes": [
+        {
+          "label": "20- PAP",
+          "x": 1206.94,
+          "y": 1349.75,
+          "width": 209.89,
+          "height": 227.84
+        }
+      ],
+      "sha256": "8094070878d6ab7019c2200f5430eb452cbab32918cc6c338e71b1a75aac5bd8"
+    },
+    {
+      "id": "GTgrRnm30gJ723ov3Oo6",
+      "file": "images/test-024.jpg",
+      "originalName": "1788696381440_109285385796200230_g5723010459300725198_c8fbbe2d2f35947487760e4f5a16e1d5.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/GTgrRnm30gJ723ov3Oo6/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 9,
+      "boxes": [
+        {
+          "label": "00",
+          "x": 1040.83,
+          "y": 1404.43,
+          "width": 431.67,
+          "height": 413.19
+        }
+      ],
+      "sha256": "967872352d478778c77f8388e476a0d9fe8ee37fa5b2cc4dff3be8ecb6f23feb"
+    },
+    {
+      "id": "FpR1HZ6OC4m2RwhHfH6h",
+      "file": "images/test-025.jpg",
+      "originalName": "1788696465672_109285385796200230_g5723010459300725198_c4ace1bef547f66399fb4005b6edba82.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/FpR1HZ6OC4m2RwhHfH6h/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "20- PAP",
+          "x": 800.32,
+          "y": 1459.31,
+          "width": 268.25,
+          "height": 197.5
+        }
+      ],
+      "sha256": "0dca223bedf68f4788c31d46f3262d4396ab59cf7b001413d9c0be13c480a5d9"
+    },
+    {
+      "id": "AlnBnS2zN5uIwXhZpBVD",
+      "file": "images/test-026.jpg",
+      "originalName": "1788426080856_109285385796200230_8890008564938245885_63fe4f2dcf8f56ee8eba915477d94c68.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/AlnBnS2zN5uIwXhZpBVD/original.jpg",
+      "width": 503,
+      "height": 503,
+      "annotationRevision": 8,
+      "boxes": [
+        {
+          "label": "41 - ALU",
+          "x": 272.71,
+          "y": 250.78,
+          "width": 355.79,
+          "height": 434.22
+        }
+      ],
+      "sha256": "657d42cf278c4d6faa29fbc521877e9cacd32d3b18e810b529ce0e54f2890c43"
+    },
+    {
+      "id": "BDxNGs0lsr72ZnMYovgM",
+      "file": "images/test-027.jpg",
+      "originalName": "1788696328248_109285385796200230_g5723010459300725198_d481eb474df62308392a8e4a1c6b4b2e.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/BDxNGs0lsr72ZnMYovgM/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 5,
+      "boxes": [
+        {
+          "label": "41 - ALU",
+          "x": 1037.74,
+          "y": 1605.59,
+          "width": 292.76,
+          "height": 315.36
+        }
+      ],
+      "sha256": "10f46e616540aae5f9eb941c065f8df1273c83a360da0d0ce50ac2b61db6d3e5"
+    },
+    {
+      "id": "GvqH40yjwSCSll3761F9",
+      "file": "images/test-028.jpg",
+      "originalName": "1788696328232_109285385796200230_g5723010459300725198_ad36d0b0ce6893ca3239612068b1f41a.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/GvqH40yjwSCSll3761F9/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 5,
+      "boxes": [
+        {
+          "label": "41 - ALU",
+          "x": 895.45,
+          "y": 1362.78,
+          "width": 276.89,
+          "height": 457.12
+        }
+      ],
+      "sha256": "61d6b2ab44b296e3c52eabdd0cbc20200e3ae1d061257f2f110caa13e3b9112c"
+    },
+    {
+      "id": "AwdHc5yCdocaqaIIRjI9",
+      "file": "images/test-029.jpg",
+      "originalName": "1788696328272_109285385796200230_g5723010459300725198_6b62b5ff3dc054faff8303540d0785f6.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/AwdHc5yCdocaqaIIRjI9/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "41 - ALU",
+          "x": 981.53,
+          "y": 1342.48,
+          "width": 129.72,
+          "height": 320.53
+        }
+      ],
+      "sha256": "75d614846bebf085732ca595adbd8eaf42ac798cc06e8049afd636f1aab84f32"
+    },
+    {
+      "id": "CfTR2vhZHnZFIiv2Lxa2",
+      "file": "images/test-030.jpg",
+      "originalName": "1788696328351_109285385796200230_g5723010459300725198_ad704fd959a608e821ed51b365b0711e.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/CfTR2vhZHnZFIiv2Lxa2/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 10,
+      "boxes": [
+        {
+          "label": "41 - ALU",
+          "x": 849.48,
+          "y": 1306.53,
+          "width": 240.81,
+          "height": 216.09
+        }
+      ],
+      "sha256": "86ffe6791cff54d1bb5c85bbe9aaa5ef222205854719d73459ffb530c5596d52"
+    },
+    {
+      "id": "DE08nWMfaDbDb2GxRHJr",
+      "file": "images/test-031.jpg",
+      "originalName": "1788696355355_109285385796200230_g5723010459300725198_997468dc40b079bbfed536e0bd9a8cd8.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/DE08nWMfaDbDb2GxRHJr/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "41 - ALU",
+          "x": 847.12,
+          "y": 1456.98,
+          "width": 414.65,
+          "height": 279.51
+        }
+      ],
+      "sha256": "316efbb9b439cec9e68588cbf5f09c9887c0354a37aae403e4e102fc264b0a36"
+    },
+    {
+      "id": "Ah2LZOqiHL9E5L6UuCQR",
+      "file": "images/test-032.jpg",
+      "originalName": "1788696465608_109285385796200230_g5723010459300725198_1615dd3938f8a2ce9d40f818b63532da.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/Ah2LZOqiHL9E5L6UuCQR/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 15,
+      "boxes": [
+        {
+          "label": "22 - PAP",
+          "x": 754.98,
+          "y": 1596.73,
+          "width": 82.45,
+          "height": 108.27
+        },
+        {
+          "label": "40 - FE",
+          "x": 884.75,
+          "y": 1609.55,
+          "width": 84.02,
+          "height": 109.65
+        }
+      ],
+      "sha256": "12484ddcb12d4f7350a66635653cb4f3d2fdd05db5e74b6ff6f18fe2594fd380"
+    },
+    {
+      "id": "IuqmbMzkWEgxOtpLtgHa",
+      "file": "images/test-033.jpg",
+      "originalName": "1788696465622_109285385796200230_g5723010459300725198_2228ad76de949f7f928c22578c5a80a2.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/IuqmbMzkWEgxOtpLtgHa/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 6,
+      "boxes": [
+        {
+          "label": "20- PAP",
+          "x": 943.52,
+          "y": 1206.87,
+          "width": 265.1,
+          "height": 186.81
+        }
+      ],
+      "sha256": "edf4fade8fb68c9a16a1c27c8759e3d6c620760fb35125532d0e30f81514d91e"
+    },
+    {
+      "id": "EGNNdcmKOTzEG9zjMyvA",
+      "file": "images/test-034.jpg",
+      "originalName": "1788426080727_109285385796200230_8890008564938245885_3a91b13bdc5529d46262eeca662d5b8a.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/EGNNdcmKOTzEG9zjMyvA/original.jpg",
+      "width": 397,
+      "height": 397,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "72 - GL",
+          "x": 200.83,
+          "y": 187.94,
+          "width": 351.67,
+          "height": 352.55
+        }
+      ],
+      "sha256": "b46735c42dc14f547eee06e3bc65d67bebeac3ebe03b7c59bca3cf9953cba37f"
+    },
+    {
+      "id": "IoGrZSyQrl7VB6JS6YeP",
+      "file": "images/test-035.jpg",
+      "originalName": "1788696328186_109285385796200230_g5723010459300725198_adde44f513f8c62fb1f0bf6cb647ee4f.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/IoGrZSyQrl7VB6JS6YeP/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "70-GL",
+          "x": 963.44,
+          "y": 1744.55,
+          "width": 746.46,
+          "height": 545.78
+        }
+      ],
+      "sha256": "aacac37ebe0948d078ae3f39a4e210748ce92130d601235768585b24c9ebd80c"
+    },
+    {
+      "id": "HAztcAV4qsalpu3qUMrZ",
+      "file": "images/test-036.jpg",
+      "originalName": "3-1-11.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/HAztcAV4qsalpu3qUMrZ/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "07-Other",
+          "x": 733.33,
+          "y": 1275.33,
+          "width": 310.5,
+          "height": 267.81
+        }
+      ],
+      "sha256": "d75933fff8862d4c65ed1c6acd940a2bac50711f21d10757f6bfa9f3597d0f48"
+    },
+    {
+      "id": "ERn9ZW9cpaPjalSl2jqh",
+      "file": "images/test-037.jpg",
+      "originalName": "3-1-2.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/ERn9ZW9cpaPjalSl2jqh/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 2,
+      "boxes": [
+        {
+          "label": "05 - PP",
+          "x": 977.17,
+          "y": 1328.3,
+          "width": 204.2,
+          "height": 324.37
+        }
+      ],
+      "sha256": "b3d578031ae9736320adbf5bd2e225c4f43768b56d91e56aa5e4f497c4455773"
+    },
+    {
+      "id": "GlO6QYi3iOXGLga5MCMd",
+      "file": "images/test-038.jpg",
+      "originalName": "1-1-3.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/GlO6QYi3iOXGLga5MCMd/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "04 - LDPE",
+          "x": 725.33,
+          "y": 1190.24,
+          "width": 342.5,
+          "height": 467.63
+        }
+      ],
+      "sha256": "3bc2950e0e225e5f4e8fcd2d09a13bb1ad303ba5c268867f0203307976f099cd"
+    },
+    {
+      "id": "G3qJdtCMfK21uI4zF9By",
+      "file": "images/test-039.jpg",
+      "originalName": "1-1-2.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/G3qJdtCMfK21uI4zF9By/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "04 - LDPE",
+          "x": 1062.43,
+          "y": 1312.22,
+          "width": 244.71,
+          "height": 371.6
+        }
+      ],
+      "sha256": "c14d15584a22b45af2657a211f39ac4937eae9e764ab4af6454c492ebc6b50f2"
+    },
+    {
+      "id": "CErevURyEKw1UbcJj4Ob",
+      "file": "images/test-040.jpg",
+      "originalName": "1-1-4.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/CErevURyEKw1UbcJj4Ob/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "04 - LDPE",
+          "x": 978.46,
+          "y": 1245.91,
+          "width": 286.76,
+          "height": 415.59
+        }
+      ],
+      "sha256": "ec9c1518aed79dc7af7a0f3291b426e2c2dab1f6894782843714c540f2e3d4d9"
+    },
+    {
+      "id": "C2xgJ2QQlalRlDv5NYMt",
+      "file": "images/test-041.jpg",
+      "originalName": "2-8.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/C2xgJ2QQlalRlDv5NYMt/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 6,
+      "boxes": [
+        {
+          "label": "01 - PET",
+          "x": 940.59,
+          "y": 1572.4,
+          "width": 203.45,
+          "height": 278.9
+        }
+      ],
+      "sha256": "4846d8dab646cb97dba0c060ae72a3c8fd845adbc84496bbcf386a2fc91ac5d5"
+    },
+    {
+      "id": "BF4Q1Vs3OtHkjldWT5FR",
+      "file": "images/test-042.jpg",
+      "originalName": "2-3.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/BF4Q1Vs3OtHkjldWT5FR/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 2,
+      "boxes": [
+        {
+          "label": "01 - PET",
+          "x": 970.82,
+          "y": 1402.93,
+          "width": 301.51,
+          "height": 401.93
+        }
+      ],
+      "sha256": "c12ad4a51c202c0bae61022e647d7e879106a6fcfdbf98a4fea14c0f2fe6242d"
+    },
+    {
+      "id": "FwJXksAO3sgd0X8qMWaP",
+      "file": "images/test-043.jpg",
+      "originalName": "2-5.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/FwJXksAO3sgd0X8qMWaP/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 3,
+      "boxes": [
+        {
+          "label": "01 - PET",
+          "x": 861.16,
+          "y": 1687.8,
+          "width": 241.03,
+          "height": 359.49
+        }
+      ],
+      "sha256": "3c6c3efa30228d81c8a8da2764cacc49f33fec27054d2b6913d8b6e391220f2f"
+    },
+    {
+      "id": "H9TCIkNVp4ASYhknI4Y5",
+      "file": "images/test-044.jpg",
+      "originalName": "9-4.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/H9TCIkNVp4ASYhknI4Y5/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "02 - HDPE",
+          "x": 912.42,
+          "y": 1313.56,
+          "width": 292.91,
+          "height": 296.59
+        }
+      ],
+      "sha256": "328d80e91ccb3912110d7df6a7c298e967b280d40c906e2e9310878a803a6b6b"
+    },
+    {
+      "id": "FFUkMJr4vmL1PrpVWeKM",
+      "file": "images/test-045.jpg",
+      "originalName": "8.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/FFUkMJr4vmL1PrpVWeKM/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "02 - HDPE",
+          "x": 868.45,
+          "y": 1403.26,
+          "width": 218.76,
+          "height": 344.53
+        }
+      ],
+      "sha256": "c250e3d724396b4a9f1da4df6da3062ff7ecf58a1ae71869b42667401b2b84a1"
+    },
+    {
+      "id": "GhnJd6JO7g76Z5xaF6E6",
+      "file": "images/test-046.jpg",
+      "originalName": "8-4.jpg",
+      "url": "https://source.roboflow.com/zppbqg7rI8blawa7zCePRbMYpVq1/GhnJd6JO7g76Z5xaF6E6/original.jpg",
+      "width": 1920,
+      "height": 2560,
+      "annotationRevision": 4,
+      "boxes": [
+        {
+          "label": "02 - HDPE",
+          "x": 820.41,
+          "y": 1043.73,
+          "width": 223.45,
+          "height": 303.3
+        }
+      ],
+      "sha256": "04584a8db05c67c56e52875fc68cbfae4bdbadeb5e72235448d81a7fdc39c7ea"
+    }
+  ]
+}

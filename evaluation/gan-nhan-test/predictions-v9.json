@@ -1,0 +1,880 @@
+{
+  "model": "dieu-hoang-2updi/gannhan-u30hc-9-yolo26s-seg-t1",
+  "confidence": 0.26,
+  "source": "Roboflow hosted inference on the original 46 test images.",
+  "images": {
+    "I9Z5LeC5APg1OBGRs0oy": {
+      "image": {
+        "width": 621,
+        "height": 601
+      },
+      "predictions": [
+        {
+          "class": "01 - PET",
+          "confidence": 0.98681640625,
+          "x": 361,
+          "y": 245,
+          "width": 50,
+          "height": 64
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "D2Th2eSkuJ4SwiJGCrmY": {
+      "image": {
+        "width": 665,
+        "height": 656
+      },
+      "predictions": [
+        {
+          "class": "23 - PAP",
+          "confidence": 0.97705078125,
+          "x": 233.5,
+          "y": 303,
+          "width": 131,
+          "height": 118
+        },
+        {
+          "class": "07-Other",
+          "confidence": 0.95654296875,
+          "x": 400,
+          "y": 329,
+          "width": 132,
+          "height": 120
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "Cx03KhXIxwlARwuqxTmb": {
+      "image": {
+        "width": 570,
+        "height": 563
+      },
+      "predictions": [
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.99169921875,
+          "x": 351.5,
+          "y": 283,
+          "width": 87,
+          "height": 100
+        },
+        {
+          "class": "90 - C-LDPE",
+          "confidence": 0.8857421875,
+          "x": 241,
+          "y": 285,
+          "width": 92,
+          "height": 106
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "Itcht9xf6SHAnTMKpsXq": {
+      "image": {
+        "width": 551,
+        "height": 527
+      },
+      "predictions": [
+        {
+          "class": "21 - PAP",
+          "confidence": 0.98291015625,
+          "x": 250,
+          "y": 367.5,
+          "width": 128,
+          "height": 155
+        },
+        {
+          "class": "05 - PP",
+          "confidence": 0.77880859375,
+          "x": 255.5,
+          "y": 127.5,
+          "width": 135,
+          "height": 149
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "Ep8CLb1bJYkKmIoMtBRB": {
+      "image": {
+        "width": 687,
+        "height": 631
+      },
+      "predictions": [
+        {
+          "class": "21 - PAP",
+          "confidence": 0.99365234375,
+          "x": 372.5,
+          "y": 265,
+          "width": 71,
+          "height": 86
+        },
+        {
+          "class": "01 - PET",
+          "confidence": 0.72021484375,
+          "x": 379.5,
+          "y": 373.5,
+          "width": 71,
+          "height": 89
+        },
+        {
+          "class": "05 - PP",
+          "confidence": 0.615234375,
+          "x": 379.5,
+          "y": 373,
+          "width": 71,
+          "height": 88
+        },
+        {
+          "class": "40 - FE",
+          "confidence": 0.373779296875,
+          "x": 379.5,
+          "y": 373,
+          "width": 71,
+          "height": 88
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "DgDjEasT1BBdOInViSlX": {
+      "image": {
+        "width": 762,
+        "height": 756
+      },
+      "predictions": [
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.921875,
+          "x": 473.5,
+          "y": 365.5,
+          "width": 51,
+          "height": 59
+        },
+        {
+          "class": "05 - PP",
+          "confidence": 0.751953125,
+          "x": 379.5,
+          "y": 358.5,
+          "width": 51,
+          "height": 59
+        },
+        {
+          "class": "84-CPAP",
+          "confidence": 0.740234375,
+          "x": 571,
+          "y": 373,
+          "width": 52,
+          "height": 60
+        },
+        {
+          "class": "05 - PP",
+          "confidence": 0.30908203125,
+          "x": 379,
+          "y": 358.5,
+          "width": 50,
+          "height": 59
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "HO0QIk5Gbchhf2ozovZp": {
+      "image": {
+        "width": 552,
+        "height": 538
+      },
+      "predictions": [
+        {
+          "class": "01 - PET",
+          "confidence": 0.986328125,
+          "x": 280.5,
+          "y": 211.5,
+          "width": 49,
+          "height": 67
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "F6zzboD1QansK6Y2cuTM": {
+      "image": {
+        "width": 530,
+        "height": 516
+      },
+      "predictions": [
+        {
+          "class": "84-CPAP",
+          "confidence": 0.6689453125,
+          "x": 235,
+          "y": 234,
+          "width": 78,
+          "height": 100
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "G1abhfPf5ggFZ0jFDsnJ": {
+      "image": {
+        "width": 632,
+        "height": 583
+      },
+      "predictions": [
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.8173828125,
+          "x": 327,
+          "y": 286,
+          "width": 68,
+          "height": 84
+        },
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.6533203125,
+          "x": 327,
+          "y": 286,
+          "width": 68,
+          "height": 84
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "GNbrEO9ug2tyoFYVhmnH": {
+      "image": {
+        "width": 552,
+        "height": 537
+      },
+      "predictions": [
+        {
+          "class": "04 - LDPE",
+          "confidence": 0.98388671875,
+          "x": 271,
+          "y": 227,
+          "width": 74,
+          "height": 98
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "FJxbKqfmAvIh5ZzgUYpE": {
+      "image": {
+        "width": 725,
+        "height": 707
+      },
+      "predictions": [
+        {
+          "class": "05 - PP",
+          "confidence": 0.8291015625,
+          "x": 405,
+          "y": 318.5,
+          "width": 168,
+          "height": 213
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "Ek0jiVKKGUxuKR7MJOGB": {
+      "image": {
+        "width": 636,
+        "height": 617
+      },
+      "predictions": [],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "D4vbeaKaVAsfr4GHR0lu": {
+      "image": {
+        "width": 550,
+        "height": 563
+      },
+      "predictions": [
+        {
+          "class": "41 - ALU",
+          "confidence": 0.9765625,
+          "x": 316,
+          "y": 300.5,
+          "width": 84,
+          "height": 119
+        },
+        {
+          "class": "71-GL",
+          "confidence": 0.517578125,
+          "x": 224,
+          "y": 302.5,
+          "width": 86,
+          "height": 119
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "DcfH0KiDH0WR2yWoktnW": {
+      "image": {
+        "width": 524,
+        "height": 516
+      },
+      "predictions": [
+        {
+          "class": "05 - PP",
+          "confidence": 0.98388671875,
+          "x": 326,
+          "y": 294,
+          "width": 106,
+          "height": 110
+        },
+        {
+          "class": "41 - ALU",
+          "confidence": 0.9736328125,
+          "x": 214.5,
+          "y": 292,
+          "width": 107,
+          "height": 108
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "J6nIyCDBIoDqymskvlNY": {
+      "image": {
+        "width": 511,
+        "height": 490
+      },
+      "predictions": [
+        {
+          "class": "90 - C-LDPE",
+          "confidence": 0.69287109375,
+          "x": 258.5,
+          "y": 259.5,
+          "width": 125,
+          "height": 147
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "GkjFcqSpDCHhq05rtTRM": {
+      "image": {
+        "width": 530,
+        "height": 649
+      },
+      "predictions": [
+        {
+          "class": "07-Other",
+          "confidence": 0.99365234375,
+          "x": 324.5,
+          "y": 540,
+          "width": 49,
+          "height": 60
+        },
+        {
+          "class": "21 - PAP",
+          "confidence": 0.984375,
+          "x": 269,
+          "y": 540,
+          "width": 48,
+          "height": 60
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "EHpNsKFqdOTC0HV3yQvp": {
+      "image": {
+        "width": 580,
+        "height": 561
+      },
+      "predictions": [
+        {
+          "class": "90 - C-LDPE",
+          "confidence": 0.31396484375,
+          "x": 249.5,
+          "y": 113.5,
+          "width": 183,
+          "height": 211
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "CE19NWBMDdfrxekSOT26": {
+      "image": {
+        "width": 643,
+        "height": 630
+      },
+      "predictions": [],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "HTJ1e7wifNkuFNuAhZSZ": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "20- PAP",
+          "confidence": 0.94482421875,
+          "x": 1209,
+          "y": 1350,
+          "width": 194,
+          "height": 224
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "CmIPKDt9Rx4KLXh6gkx5": {
+      "image": {
+        "width": 578,
+        "height": 590
+      },
+      "predictions": [
+        {
+          "class": "84-CPAP",
+          "confidence": 0.59814453125,
+          "x": 285.5,
+          "y": 304,
+          "width": 117,
+          "height": 152
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "JAaMmrG5PRDoLOXl7I7A": {
+      "image": {
+        "width": 508,
+        "height": 507
+      },
+      "predictions": [
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.97509765625,
+          "x": 314,
+          "y": 268.5,
+          "width": 86,
+          "height": 115
+        },
+        {
+          "class": "21 - PAP",
+          "confidence": 0.97265625,
+          "x": 197.5,
+          "y": 275.5,
+          "width": 91,
+          "height": 121
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "EX2WU53xE3gSU5RYRJj6": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "21 - PAP",
+          "confidence": 0.9873046875,
+          "x": 960,
+          "y": 1464,
+          "width": 428,
+          "height": 516
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "GTgrRnm30gJ723ov3Oo6": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "00",
+          "confidence": 0.67724609375,
+          "x": 1038,
+          "y": 1406,
+          "width": 436,
+          "height": 406
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "E4lvxCnspxdJufLjpetw": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "21 - PAP",
+          "confidence": 0.9033203125,
+          "x": 704,
+          "y": 1301,
+          "width": 218,
+          "height": 314
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "AwdHc5yCdocaqaIIRjI9": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "FpR1HZ6OC4m2RwhHfH6h": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "20- PAP",
+          "confidence": 0.93701171875,
+          "x": 799.5,
+          "y": 1462,
+          "width": 275,
+          "height": 198
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "GvqH40yjwSCSll3761F9": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "41 - ALU",
+          "confidence": 0.767578125,
+          "x": 895.5,
+          "y": 1359,
+          "width": 267,
+          "height": 438
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "BDxNGs0lsr72ZnMYovgM": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "41 - ALU",
+          "confidence": 0.98876953125,
+          "x": 1038,
+          "y": 1604,
+          "width": 288,
+          "height": 312
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "AlnBnS2zN5uIwXhZpBVD": {
+      "image": {
+        "width": 503,
+        "height": 503
+      },
+      "predictions": [
+        {
+          "class": "41 - ALU",
+          "confidence": 0.86962890625,
+          "x": 279,
+          "y": 250.5,
+          "width": 328,
+          "height": 429
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "CfTR2vhZHnZFIiv2Lxa2": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "41 - ALU",
+          "confidence": 0.5234375,
+          "x": 849,
+          "y": 1308.5,
+          "width": 238,
+          "height": 207
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "HAztcAV4qsalpu3qUMrZ": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "07-Other",
+          "confidence": 0.98583984375,
+          "x": 736,
+          "y": 1275.5,
+          "width": 308,
+          "height": 249
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "EGNNdcmKOTzEG9zjMyvA": {
+      "image": {
+        "width": 397,
+        "height": 397
+      },
+      "predictions": [],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "IuqmbMzkWEgxOtpLtgHa": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "20- PAP",
+          "confidence": 0.98583984375,
+          "x": 944.5,
+          "y": 1207.5,
+          "width": 255,
+          "height": 175
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "IoGrZSyQrl7VB6JS6YeP": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "70-GL",
+          "confidence": 0.94775390625,
+          "x": 964.5,
+          "y": 1745,
+          "width": 741,
+          "height": 540
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "DE08nWMfaDbDb2GxRHJr": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "41 - ALU",
+          "confidence": 0.5390625,
+          "x": 850,
+          "y": 1454.5,
+          "width": 412,
+          "height": 287
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "Ah2LZOqiHL9E5L6UuCQR": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "22 - PAP",
+          "confidence": 0.9326171875,
+          "x": 754,
+          "y": 1597,
+          "width": 80,
+          "height": 108
+        },
+        {
+          "class": "40 - FE",
+          "confidence": 0.6943359375,
+          "x": 883.5,
+          "y": 1608.5,
+          "width": 79,
+          "height": 103
+        },
+        {
+          "class": "22 - PAP",
+          "confidence": 0.3173828125,
+          "x": 753.5,
+          "y": 1596.5,
+          "width": 79,
+          "height": 107
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "CErevURyEKw1UbcJj4Ob": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "04 - LDPE",
+          "confidence": 0.8896484375,
+          "x": 974,
+          "y": 1243,
+          "width": 286,
+          "height": 402
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "C2xgJ2QQlalRlDv5NYMt": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "01 - PET",
+          "confidence": 0.85693359375,
+          "x": 941,
+          "y": 1576,
+          "width": 206,
+          "height": 266
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "BF4Q1Vs3OtHkjldWT5FR": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "01 - PET",
+          "confidence": 0.9755859375,
+          "x": 967.5,
+          "y": 1412,
+          "width": 287,
+          "height": 394
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "GlO6QYi3iOXGLga5MCMd": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "04 - LDPE",
+          "confidence": 0.8115234375,
+          "x": 726.5,
+          "y": 1190.5,
+          "width": 329,
+          "height": 445
+        },
+        {
+          "class": "41 - ALU",
+          "confidence": 0.556640625,
+          "x": 726.5,
+          "y": 1190.5,
+          "width": 329,
+          "height": 445
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "G3qJdtCMfK21uI4zF9By": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "ERn9ZW9cpaPjalSl2jqh": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "05 - PP",
+          "confidence": 0.95751953125,
+          "x": 974.5,
+          "y": 1325.5,
+          "width": 217,
+          "height": 323
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "GhnJd6JO7g76Z5xaF6E6": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.99072265625,
+          "x": 819.5,
+          "y": 1042,
+          "width": 219,
+          "height": 308
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "FwJXksAO3sgd0X8qMWaP": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "01 - PET",
+          "confidence": 0.98095703125,
+          "x": 857.5,
+          "y": 1692,
+          "width": 231,
+          "height": 354
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "FFUkMJr4vmL1PrpVWeKM": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.98876953125,
+          "x": 870.5,
+          "y": 1406,
+          "width": 219,
+          "height": 348
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    },
+    "H9TCIkNVp4ASYhknI4Y5": {
+      "image": {
+        "width": 1920,
+        "height": 2560
+      },
+      "predictions": [
+        {
+          "class": "02 - HDPE",
+          "confidence": 0.99365234375,
+          "x": 908,
+          "y": 1318,
+          "width": 292,
+          "height": 292
+        }
+      ],
+      "modelPackageId": "87b7a9f9d2c748a823628a6a32cfd4b6"
+    }
+  }
+}

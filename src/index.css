@@ -1,0 +1,288 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes sorting-board-sheen {
+  0%, 100% { opacity: .12; transform: translateX(-18%) rotate(-12deg); }
+  50% { opacity: .3; transform: translateX(18%) rotate(-12deg); }
+}
+
+@keyframes sorting-pop-ring {
+  0% { opacity: .9; transform: translate(-50%, -50%) scale(.25); }
+  75% { opacity: .75; }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(3.8); }
+}
+
+@keyframes sorting-pop-particle {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(.5) rotate(var(--leaf-angle, 0deg)); }
+  70% { opacity: .95; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--particle-x)), calc(-50% + var(--particle-y))) scale(0) rotate(calc(var(--leaf-angle, 0deg) + 150deg)); }
+}
+
+@keyframes sorting-pop-score {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(.65); }
+  18% { opacity: 1; transform: translate(-50%, -8px) scale(1.12); }
+  100% { opacity: 0; transform: translate(-50%, -42px) scale(1); }
+}
+
+@keyframes sorting-loaded-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(110, 231, 183, .15), 0 4px 12px rgba(0, 0, 0, .25); }
+  50% { box-shadow: 0 0 0 5px rgba(110, 231, 183, .16), 0 0 22px rgba(52, 211, 153, .55); }
+}
+
+@keyframes sorting-danger-pulse {
+  0%, 100% { box-shadow: inset 0 0 0 1px rgba(251, 113, 133, .2), 0 0 12px rgba(251, 113, 133, .12); }
+  50% { box-shadow: inset 0 0 0 2px rgba(251, 113, 133, .55), 0 0 25px rgba(251, 113, 133, .32); }
+}
+
+@keyframes sorting-danger-line {
+  0%, 100% { opacity: .72; stroke-width: 2; }
+  50% { opacity: 1; stroke-width: 4; }
+}
+
+@keyframes sorting-combo-callout {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.55) rotate(-5deg); filter: blur(5px); }
+  14% { opacity: 1; transform: translate(-50%, -50%) scale(1.1) rotate(1deg); filter: blur(0); }
+  24%, 68% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(0); }
+  100% { opacity: 0; transform: translate(-50%, -68%) scale(1.08) rotate(2deg); filter: blur(2px); }
+}
+
+.sorting-board-shine {
+  background: linear-gradient(112deg, transparent 24%, rgba(209, 250, 229, .12) 48%, transparent 72%);
+  animation: sorting-board-sheen 11s ease-in-out infinite;
+}
+
+.game-pop-burst {
+  width: 1px;
+  height: 1px;
+  transform: translate(-50%, -50%);
+  color: var(--burst-color, #6ee7b7);
+}
+
+.game-pop-ring {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  border: 2px solid currentColor;
+  border-radius: 9999px;
+  box-shadow: 0 0 18px currentColor;
+  animation: sorting-pop-ring 560ms cubic-bezier(.12, .8, .3, 1) forwards;
+}
+
+.game-pop-particle {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px 8px 2px 8px;
+  background: currentColor;
+  box-shadow: 0 0 10px currentColor;
+  animation: sorting-pop-particle 580ms cubic-bezier(.16, 1, .3, 1) var(--particle-delay, 0ms) forwards;
+}
+
+.game-pop-score {
+  position: absolute;
+  left: 0;
+  top: -7px;
+  color: white;
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .8), 0 0 12px currentColor;
+  animation: sorting-pop-score 680ms ease-out forwards;
+}
+
+.game-combo-callout {
+  position: absolute;
+  z-index: 20;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  max-width: calc(100% - 24px);
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, .65);
+  border-radius: 18px;
+  padding: 10px 16px;
+  pointer-events: none;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, .4), 0 0 28px currentColor;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .5);
+  white-space: nowrap;
+  animation: sorting-combo-callout 1400ms cubic-bezier(.2, .8, .2, 1) both;
+}
+
+.game-combo-good {
+  color: #ecfdf5;
+  background: linear-gradient(110deg, rgba(5, 150, 105, .96), rgba(16, 185, 129, .92));
+}
+
+.game-combo-perfect {
+  color: #ecfeff;
+  background: linear-gradient(110deg, rgba(8, 145, 178, .97), rgba(37, 99, 235, .94));
+}
+
+.game-combo-excellent {
+  color: #fffbeb;
+  background: linear-gradient(110deg, rgba(217, 119, 6, .98), rgba(234, 88, 12, .96));
+}
+
+.game-loaded-symbol {
+  animation: sorting-loaded-glow 2.2s ease-in-out infinite;
+}
+
+.game-projectile-glow {
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, .65));
+}
+
+.sorting-board-danger {
+  animation: sorting-danger-pulse 1.2s ease-in-out infinite;
+}
+
+.sorting-danger-line {
+  animation: sorting-danger-line .75s ease-in-out infinite;
+  filter: drop-shadow(0 0 4px rgba(251, 113, 133, .85));
+}
+
+@keyframes sorting-cell-pop {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(.8); }
+  35% { opacity: .9; transform: translate(-50%, -50%) scale(1.18); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.55); }
+}
+
+@keyframes sorting-pressure-wave {
+  0% { opacity: 0; transform: translateY(-60%); }
+  20% { opacity: .8; }
+  100% { opacity: 0; transform: translateY(150%); }
+}
+
+@keyframes sorting-launcher-recoil {
+  35% { transform: translateY(6px) scale(.96); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes sorting-aim-flow {
+  to { stroke-dashoffset: -22; }
+}
+
+.game-cell-pop {
+  position: absolute;
+  z-index: 7;
+  pointer-events: none;
+  border: 3px solid var(--burst-color);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, .8), transparent 70%);
+  box-shadow: 0 0 14px var(--burst-color);
+  animation: sorting-cell-pop 420ms ease-out both;
+}
+
+.game-projectile {
+  position: absolute;
+  z-index: 10;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.game-projectile::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 84px;
+  height: 18px;
+  margin-top: -9px;
+  transform-origin: 0 50%;
+  transform: rotate(var(--trail-angle));
+  border-radius: 50%;
+  background: linear-gradient(90deg, var(--trail-color), transparent);
+  opacity: .65;
+  filter: blur(3px);
+}
+
+.game-launcher-recoil {
+  animation: sorting-launcher-recoil 220ms ease-out;
+}
+
+.game-aim-line {
+  animation: sorting-aim-flow 1.1s linear infinite;
+}
+
+.game-pressure-wave {
+  position: absolute;
+  z-index: 6;
+  inset: 0 0 auto;
+  height: 100px;
+  pointer-events: none;
+  background: linear-gradient(transparent, rgba(251, 191, 36, .35), transparent);
+  border-top: 2px solid rgba(253, 230, 138, .8);
+  animation: sorting-pressure-wave 800ms ease-out both;
+}
+
+#sorting-game-board[data-paused="true"] *,
+#sorting-game-board[data-paused="true"] *::before {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sorting-board-shine,
+  .game-pop-ring,
+  .game-pop-particle,
+  .game-pop-score,
+  .game-combo-callout,
+  .game-loaded-symbol,
+  .sorting-board-danger,
+  .sorting-danger-line {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  /* Keep the short combo message visible when reduced motion skips its animation. */
+  .game-combo-callout {
+    animation: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  .game-aim-line,
+  .game-launcher-recoil {
+    animation: none;
+  }
+
+  .game-projectile::before,
+  .game-pop-particle {
+    display: none;
+  }
+
+  .game-cell-pop,
+  .game-pop-ring {
+    animation: none !important;
+    opacity: .6;
+    transform: translate(-50%, -50%);
+  }
+
+  .game-pop-score {
+    animation: none !important;
+    transform: translate(-50%, -24px);
+  }
+
+  .game-pressure-wave {
+    animation-name: sorting-pressure-fade;
+  }
+}
+
+@keyframes sorting-pressure-fade {
+  0%, 75% { opacity: .7; }
+  100% { opacity: 0; }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "RecycleScan - Nhận Diện Mã Tái Chế",
+  "description": "Ứng dụng di động phát hiện và nhận diện mã tái chế tích hợp mô hình thị giác Roboflow Workflows YOLO và ống kính camera thực tế.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

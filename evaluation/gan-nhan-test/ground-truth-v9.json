@@ -1,0 +1,9 @@
+{
+  "images/test-001.png": [
+    {"label":"23 - PAP","x":233,"y":303.95,"width":131,"height":117.39},
+    {"label":"07-Other","x":400.1,"y":329.48,"width":127.58,"height":118.69}
+  ],
+  "images/test-038.jpg": [
+    {"label":"04 - LDPE","x":725.33,"y":1188.24,"width":342.5,"height":463.63}
+  ]
+}
